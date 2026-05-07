@@ -1,0 +1,31 @@
+Aprimoramento Progressivo e Degradação Suave
+
+    Aprimoramento progressivo/ bottom-up:
+        projetar da menor tela para a maior tela
+        permite que os designers se concentrem mais nas capacidades básicas do produto que estamos projetando no início do projetando
+        priorizam os elementos mais importantes, os recursos vão avançando a medida que o tamanho dos dispositivos aumentam
+        está intimamente relacionada a um conceito mobile-first
+                                                        |-> prioriza a mobilidade (móvel)
+        garante uma maior acessibilidade de acesso
+        acessível à internet
+        reduz o tempo de carga
+
+    Degradação suave/ top-down:
+        projetar da maior para a menor
+        começa com uma tela grande com todos os recurso e vai reduzindo com a diminuição das telas
+
+    Para projetar de forma eficaz para um dispositivo específico, deve-se considerar:
+        tamanho da tela
+        resolução da tela 
+        contexto de uso
+        funcionalidade
+        layout do conteúdo, como o usuário o acessa
+
+    4 C's:
+        consistência => design uniforme em todos os tipos de telas
+        contuidade => oferecer aos usuários uma experiência suave à medida que se movem entre dispositivos
+        contexto => projetar para as necessidades de um dispositivo específico e maneira como usará em uma determinada situação
+        complementaridade => como o design em cada dispositivo pode melhorar a experiência geral do usuário
+
+
+    
